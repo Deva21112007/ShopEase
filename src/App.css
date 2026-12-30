@@ -1,0 +1,55 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f5ff;
+  color: #333;
+}
+
+nav {
+  background: #8b5cf6;
+  padding: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.home h1 {
+  color: #8b5cf6;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.home p {
+  margin: 15px;
+}
+
+.shop-btn {
+  display: inline-block;
+  background: #ec4899;
+  color: white;
+  padding: 12px 25px;
+  margin: 25px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.home section {
+  margin-top: 40px;
+}
